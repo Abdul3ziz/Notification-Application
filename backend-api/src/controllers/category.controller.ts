@@ -39,6 +39,7 @@ export const createCategory = async (req: AuthRequest, res: Response) => {
       name,
       colorHex,
       iconName,
+      isDefault: false,
     });
 
     res.status(201).json(category);

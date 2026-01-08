@@ -20,11 +20,15 @@ export const register = async (req: Request, res: Response) => {
       passwordHash,
       displayName,
       authProvider: 'email',
+      isAdmin: false,
+      isActive: true,
     });
 
-    const token = jwt.sign({ userId: user.id }, process.env.JWT_SECRET!, {
-      expiresIn: process.env.JWT_EXPIRATION || '7d',
-    });
+    const token = jwt.sign(
+      { userId: user.id },
+      process.env.JWT_SECRET!,
+      { expiresIn: process.env.JWT_EXPIRATION || '7d' } as jwt.SignOptions
+    );
 
     res.status(201).json({
       token,
@@ -62,9 +66,11 @@ export const login = async (req: Request, res: Response) => {
 
     await user.update({ lastLoginAt: new Date() });
 
-    const token = jwt.sign({ userId: user.id }, process.env.JWT_SECRET!, {
-      expiresIn: process.env.JWT_EXPIRATION || '7d',
-    });
+    const token = jwt.sign(
+      { userId: user.id },
+      process.env.JWT_SECRET!,
+      { expiresIn: process.env.JWT_EXPIRATION || '7d' } as jwt.SignOptions
+    );
 
     res.json({
       token,
@@ -102,7 +108,9 @@ export const socialLogin = async (req: Request, res: Response) => {
         email,
         displayName: decodedToken.name || email.split('@')[0],
         photoUrl: decodedToken.picture,
-        authProvider: provider,
+        authProvider: provider as 'google' | 'apple' | 'twitter',
+        isAdmin: false,
+        isActive: true,
       });
     } else {
       // Update existing user
@@ -112,9 +120,11 @@ export const socialLogin = async (req: Request, res: Response) => {
       });
     }
 
-    const token = jwt.sign({ userId: user.id }, process.env.JWT_SECRET!, {
-      expiresIn: process.env.JWT_EXPIRATION || '7d',
-    });
+    const token = jwt.sign(
+      { userId: user.id },
+      process.env.JWT_SECRET!,
+      { expiresIn: process.env.JWT_EXPIRATION || '7d' } as jwt.SignOptions
+    );
 
     res.json({
       token,

@@ -46,6 +46,9 @@ export const createBroadcast = async (req: AuthRequest, res: Response) => {
       openInApp: openInApp || false,
       scheduledAt: scheduledAt || new Date(),
       totalUsers: users.length,
+      status: 'scheduled',
+      deliveredCount: 0,
+      failedCount: 0,
     });
 
     // Send notifications immediately if not scheduled for later
