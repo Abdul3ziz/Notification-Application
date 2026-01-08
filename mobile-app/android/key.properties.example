@@ -1,0 +1,11 @@
+# Keystore configuration for release builds
+# Copy this file to key.properties and fill in your values
+# NEVER commit key.properties to version control!
+
+storePassword=your-keystore-password
+keyPassword=your-key-password
+keyAlias=reminder-app
+storeFile=/path/to/your/keystore.jks
+
+# To create a keystore, run:
+# keytool -genkey -v -keystore ~/reminder-app-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias reminder-app
