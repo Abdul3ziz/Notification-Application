@@ -1,0 +1,16 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="180" fill="#4A90D9"/>
+
+  <!-- Bell Icon -->
+  <path d="M512 128C389.85 128 290 227.85 290 350V500C290 530 260 580 230 610H794C764 580 734 530 734 500V350C734 227.85 634.15 128 512 128Z" fill="white"/>
+
+  <!-- Bell Bottom -->
+  <ellipse cx="512" cy="610" rx="280" ry="60" fill="white"/>
+
+  <!-- Bell Clapper -->
+  <circle cx="512" cy="720" r="70" fill="white"/>
+
+  <!-- Notification Dot -->
+  <circle cx="700" cy="250" r="100" fill="#FF5252"/>
+</svg>

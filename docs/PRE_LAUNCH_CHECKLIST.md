@@ -16,12 +16,12 @@ Use this checklist to ensure everything is ready before submitting your app to t
   - Identity verified
 
 ### Domain & Hosting
-- [ ] **Domain name** purchased (e.g., yourapp.com)
+- [ ] **Domain name** purchased (e.g., remindernotify.app)
 - [ ] **SSL certificate** configured (HTTPS)
 - [ ] **Backend API** deployed and accessible
 - [ ] **Admin dashboard** deployed
-- [ ] **Privacy policy** page published at yourapp.com/privacy
-- [ ] **Terms of service** page published at yourapp.com/terms
+- [ ] **Privacy policy** page published at remindernotify.app/privacy
+- [ ] **Terms of service** page published at remindernotify.app/terms
 - [ ] **Support page** or email configured
 
 ---
@@ -37,7 +37,7 @@ Use this checklist to ensure everything is ready before submitting your app to t
 - [ ] Rate limiting enabled
 - [ ] Error logging configured
 - [ ] Backup strategy in place
-- [ ] Health endpoint responding: https://api.yourapp.com/health
+- [ ] Health endpoint responding: https://api.remindernotify.app/health
 
 ### Firebase Configuration
 - [ ] **Production Firebase project** created (NOT demo)
@@ -66,7 +66,7 @@ Use this checklist to ensure everything is ready before submitting your app to t
 ### General Configuration
 - [ ] Update API endpoint in `lib/config/app_config.dart`:
   ```dart
-  static const String apiBaseUrl = 'https://api.yourapp.com/api';
+  static const String apiBaseUrl = 'https://api.remindernotify.app/api';
   ```
 - [ ] App name set in `pubspec.yaml`
 - [ ] Version number set: `version: 1.0.0+1`
@@ -75,7 +75,7 @@ Use this checklist to ensure everything is ready before submitting your app to t
 ### Android Configuration
 - [ ] Package name updated in `android/app/build.gradle`:
   ```gradle
-  applicationId "com.yourcompany.reminderapp"
+  applicationId "com.remindernotify.app"
   ```
 - [ ] `google-services.json` added to `android/app/`
 - [ ] Keystore created:

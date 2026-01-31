@@ -82,7 +82,7 @@ WHY CHOOSE REMINDER APP?
 
 Download now and never forget important moments again!
 
-Questions or feedback? Contact us at support@yourapp.com
+Questions or feedback? Contact us at support@remindernotify.app
 ```
 
 ### Google Play Store (4000 characters max)
@@ -172,11 +172,11 @@ DOWNLOAD NOW:
 Join thousands of users who never miss important moments!
 
 NEED HELP?
-We're here for you! Contact us at support@yourapp.com
+We're here for you! Contact us at support@remindernotify.app
 
 Follow us for updates and tips:
-• Website: https://yourapp.com
-• Twitter: @YourReminderApp
+• Website: https://remindernotify.app
+• Twitter: @ReminderNotify
 • Instagram: @reminderapp
 
 Thank you for choosing Reminder App! 🎉
@@ -225,7 +225,7 @@ Features in this release:
 
 We're excited to help you never miss important moments!
 
-Got feedback? We'd love to hear from you at support@yourapp.com
+Got feedback? We'd love to hear from you at support@remindernotify.app
 ```
 
 ---
@@ -267,10 +267,10 @@ Create smart reminders with images, links, and custom schedules. Works offline. 
 
 ## Support Information
 
-**Support Email:** support@yourapp.com
-**Website:** https://yourapp.com
-**Privacy Policy:** https://yourapp.com/privacy
-**Terms of Service:** https://yourapp.com/terms
+**Support Email:** support@remindernotify.app
+**Website:** https://remindernotify.app
+**Privacy Policy:** https://remindernotify.app/privacy
+**Terms of Service:** https://remindernotify.app/terms
 
 ---
 
@@ -326,13 +326,13 @@ Create smart reminders with images, links, and custom schedules. Works offline. 
 
 ## Copyright
 
-© 2024 [Your Company Name]. All rights reserved.
+© 2025 ReminderNotify. All rights reserved.
 
 ---
 
 ## Demo Account (if required by Apple)
 
-**Username:** demo@yourapp.com
+**Username:** demo@remindernotify.app
 **Password:** [Provide secure demo password]
 
 **Demo Account Features:**
@@ -375,4 +375,4 @@ Create smart reminders with images, links, and custom schedules. Works offline. 
 
 ---
 
-**Last Updated:** [Current Date]
+**Last Updated:** January 2025

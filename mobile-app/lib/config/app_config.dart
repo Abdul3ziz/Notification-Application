@@ -1,11 +1,30 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 
 class AppConfig {
   static const String appName = 'Reminder App';
+  static const String appVersion = '1.0.0';
+  static const String packageName = 'com.remindernotify.app';
+
+  // API Configuration
+  // For production builds, set API_BASE_URL environment variable:
+  // flutter build apk --dart-define=API_BASE_URL=https://api.remindernotify.app/api
   static const String apiBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://localhost:3000/api',
+    defaultValue: kReleaseMode
+        ? 'https://api.remindernotify.app/api'  // Production URL
+        : 'http://localhost:3000/api',           // Development URL
   );
+
+  // App Store URLs (update after publishing)
+  static const String appStoreUrl = 'https://apps.apple.com/app/reminder-app/id000000000';
+  static const String playStoreUrl = 'https://play.google.com/store/apps/details?id=com.remindernotify.app';
+
+  // Support & Legal URLs
+  static const String supportEmail = 'support@remindernotify.app';
+  static const String websiteUrl = 'https://remindernotify.app';
+  static const String privacyPolicyUrl = 'https://remindernotify.app/privacy';
+  static const String termsOfServiceUrl = 'https://remindernotify.app/terms';
 
   // Supported languages
   static const List<Locale> supportedLocales = [

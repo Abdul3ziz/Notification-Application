@@ -61,9 +61,13 @@ admin-dashboard/.env
 *.pem
 *.p12
 *.keystore
+*.jks
 firebase-adminsdk-*.json
 credentials.json
 secrets/
+
+# Android signing - NEVER commit these with real values
+mobile-app/android/key.properties
 
 # Database
 *.db

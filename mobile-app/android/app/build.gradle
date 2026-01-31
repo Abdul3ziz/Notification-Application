@@ -30,7 +30,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace "com.reminderapp.app"
+    namespace "com.remindernotify.app"
     compileSdk flutter.compileSdkVersion
     ndkVersion flutter.ndkVersion
 
@@ -48,8 +48,7 @@ android {
     }
 
     defaultConfig {
-        // TODO: Update this with your actual package name
-        applicationId "com.yourcompany.reminderapp"
+        applicationId "com.remindernotify.app"
 
         minSdkVersion 21
         targetSdkVersion flutter.targetSdkVersion

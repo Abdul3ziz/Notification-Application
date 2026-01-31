@@ -7,7 +7,7 @@ Before we can publish, you need:
 ### Required Accounts & Fees
 - [ ] **Apple Developer Account** - $99/year (https://developer.apple.com)
 - [ ] **Google Play Developer Account** - $25 one-time (https://play.google.com/console)
-- [ ] **Domain Name** for backend API (e.g., yourapp.com)
+- [ ] **Domain Name** for backend API (e.g., remindernotify.app)
 - [ ] **Hosting** for backend (AWS, Heroku, DigitalOcean, etc.)
 
 ### Required Credentials
@@ -90,14 +90,14 @@ JWT_SECRET=your-very-long-random-secret-key-here
 FIREBASE_PROJECT_ID=your-real-project-id
 FIREBASE_CLIENT_EMAIL=firebase-adminsdk@yourproject.iam.gserviceaccount.com
 FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n..."
-CORS_ORIGIN=https://admin.yourapp.com
+CORS_ORIGIN=https://admin.remindernotify.app
 ```
 
 #### 1.3 Set Up HTTPS with SSL Certificate
 
 ```bash
 # Using Let's Encrypt (free)
-sudo certbot --nginx -d api.yourapp.com
+sudo certbot --nginx -d api.remindernotify.app
 ```
 
 #### 1.4 Deploy Admin Dashboard
@@ -174,7 +174,7 @@ Edit `mobile-app/android/app/build.gradle`:
 ```gradle
 android {
     defaultConfig {
-        applicationId "com.yourcompany.reminderapp"  # Change this
+        applicationId "com.remindernotify.app"  # Change this
         minSdkVersion 21
         targetSdkVersion 34
         versionCode 1
@@ -188,7 +188,7 @@ Edit `mobile-app/ios/Runner/Info.plist`:
 <key>CFBundleDisplayName</key>
 <string>Reminder App</string>
 <key>CFBundleIdentifier</key>
-<string>com.yourcompany.reminderapp</string>  <!-- Change this -->
+<string>com.remindernotify.app</string>  <!-- Change this -->
 <key>CFBundleShortVersionString</key>
 <string>1.0.0</string>
 <key>CFBundleVersion</key>
@@ -199,7 +199,7 @@ Edit `mobile-app/ios/Runner/Info.plist`:
 
 Edit `mobile-app/lib/config/app_config.dart`:
 ```dart
-static const String apiBaseUrl = 'https://api.yourapp.com/api';
+static const String apiBaseUrl = 'https://api.remindernotify.app/api';
 ```
 
 #### 3.3 Configure Deep Linking
@@ -212,7 +212,7 @@ static const String apiBaseUrl = 'https://api.yourapp.com/api';
     <category android:name="android.intent.category.BROWSABLE" />
     <data
         android:scheme="https"
-        android:host="yourapp.com" />
+        android:host="remindernotify.app" />
 </intent-filter>
 ```
 
@@ -278,7 +278,7 @@ I'll create a script to help you generate all required sizes from a single 1024x
    - Platform: iOS
    - Name: Reminder App
    - Primary Language: English (U.S.)
-   - Bundle ID: com.yourcompany.reminderapp
+   - Bundle ID: com.remindernotify.app
    - SKU: REMINDER001
 
 #### 5.2 Build and Archive
@@ -306,7 +306,7 @@ In Xcode:
 
 **App Store Connect → App Information:**
 
-1. **Privacy Policy URL**: https://yourapp.com/privacy
+1. **Privacy Policy URL**: https://remindernotify.app/privacy
 2. **Category**: Productivity
 3. **Content Rights**: Your name/company
 4. **Age Rating**: 4+
@@ -344,8 +344,8 @@ Download now and never forget again!
 ```
 
 3. **Keywords**: reminder, notification, daily, tasks, habits, productivity
-4. **Support URL**: https://yourapp.com/support
-5. **Marketing URL**: https://yourapp.com
+4. **Support URL**: https://remindernotify.app/support
+5. **Marketing URL**: https://remindernotify.app
 
 **Build:**
 1. Select the uploaded build
@@ -356,7 +356,7 @@ Download now and never forget again!
 1. Add App Review Information
 2. Contact Information
 3. Demo Account (if needed):
-   - Username: demo@yourapp.com
+   - Username: demo@remindernotify.app
    - Password: Provide a test account
 
 Click **Submit for Review**
@@ -537,11 +537,11 @@ WHY CHOOSE REMINDER APP?
 Download now and never forget important moments again!
 
 SUPPORT & FEEDBACK:
-We'd love to hear from you! Contact us at support@yourapp.com
+We'd love to hear from you! Contact us at support@remindernotify.app
 
 Follow us for updates:
 Twitter: @YourApp
-Website: https://yourapp.com
+Website: https://remindernotify.app
 ```
 
 4. **App icon**: Upload 512x512 PNG
@@ -556,10 +556,10 @@ Website: https://yourapp.com
 
 **Contact details:**
 
-1. **Email**: support@yourapp.com
+1. **Email**: support@remindernotify.app
 2. **Phone**: Optional
-3. **Website**: https://yourapp.com
-4. **Privacy policy**: https://yourapp.com/privacy
+3. **Website**: https://remindernotify.app
+4. **Privacy policy**: https://remindernotify.app/privacy
 
 **Store settings:**
 

@@ -61,7 +61,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.yourcompany.reminderapp</string>
+			<string>com.remindernotify.app</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>reminderapp</string>
@@ -72,7 +72,7 @@
 	<!-- Universal Links -->
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>applinks:yourapp.com</string>
+		<string>applinks:remindernotify.app</string>
 	</array>
 
 	<!-- Firebase -->
